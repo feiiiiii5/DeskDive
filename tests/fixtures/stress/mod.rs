@@ -446,7 +446,7 @@ async fn exercise(
             let (status, body) = if fault == Control {
                 (
                     "200 OK",
-                    r#"{"choices":[{"message":{"content":"{\"point\":[0.5,0.5]}"}}]}"#,
+                    r#"{"choices":[{"message":{"content":"{\"point\":[500,500]}"}}]}"#,
                 )
             } else {
                 ("500 Internal Server Error", "{}")

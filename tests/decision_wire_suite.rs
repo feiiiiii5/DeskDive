@@ -525,7 +525,7 @@ async fn generative_routes_accept_rationales_and_use_their_own_image_and_auth_fo
 async fn decision_and_grounding_share_the_cap_and_chat_settings() {
     let (url,requests)=fixture::http(vec![
         json!({"choices":[{"message":{"content":"{\"verdict\":\"ignore\"}"}}],"usage":{"prompt_tokens":2}}),
-        json!({"choices":[{"message":{"content":"{\"point\":[0.3,0.5]}"}}],"usage":{"prompt_tokens":2}}),
+        json!({"choices":[{"message":{"content":"{\"point\":[300,500]}"}}],"usage":{"prompt_tokens":2}}),
     ]).await;
     let meter = SessionMeter::new(Some(10));
     let bundle = routes(
